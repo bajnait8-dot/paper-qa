@@ -120,50 +120,7 @@ Here are some features:
 [LiteLLM general docs]: https://docs.litellm.ai/docs/
 
 By default, it uses [OpenAI embeddings](https://platform.openai.com/docs/guides/embeddings)
-and [models](https://platform.openai.com/docs/models) with a Numpy vector DB to embed and search documents.
-However, you can easily use other closed-source, open-source models or embeddings (see details below).
-
-PaperQA2 depends on some awesome libraries/APIs that make our repo possible.
-Here are some in no particular order:
-
-1. [Semantic Scholar](https://www.semanticscholar.org/)
-2. [Crossref](https://www.crossref.org/)
-3. [Unpaywall](https://unpaywall.org/)
-4. [Pydantic](https://docs.pydantic.dev/latest/)
-5. [tantivy](https://github.com/quickwit-oss/tantivy)
-6. [LiteLLM][LiteLLM general docs]
-7. [pybtex](https://pybtex.org/)
-
-### PaperQA2 vs PaperQA
-
-We've been working hard on fundamental upgrades for a while
-and mostly followed [SemVer](https://semver.org/), until [December 2025](#paperqa2-goes-calver-in-december-2025).
-Meaning we've incremented the major version number on each breaking change.
-This brings us to the current major version number v5.
-So why call is the repo now called PaperQA2?
-We wanted to remark on the fact though that we've
-exceeded human performance on [many important metrics](https://paper.wikicrow.ai).
-So we arbitrarily call version 5 and onward PaperQA2,
-and versions before it as PaperQA1 to denote the significant change in performance.
-We recognize that we are challenged at naming and counting at FutureHouse,
-so we reserve the right at any time to arbitrarily change the name to PaperCrow.
-
-### PaperQA2 Goes CalVer in December 2025
-
-Prior to December 2025 we used [semantic versioning](https://semver.org/).
-This eventually led to confusion in two ways:
-
-1. Developers: should we major version bump based on
-   settings or fundamental system capabilities?
-   What if a bug fix requires breaking changes to the agent's behaviors?
-2. Speaking: should one use terminology from our publications
-   (e.g. [PaperQA1](https://arxiv.org/abs/2312.07559),
-   [PaperQA2](https://arxiv.org/abs/2409.13740))
-   or the Git tags (e.g. v5) from this repo/package?
-   When someone says "PaperQA" -- what version do they mean?
-
-To resolve these confusions, in December 2025,
-we moved to [calendar versioning](https://calver.org/).
+and [models](https://platform.openai.com/docs/m versioning](https://calver.org/).
 The developer burden is diminished because
 we're basically removing guarantees of backwards compatibility across releases
 (as CalVer is [ZeroVer](https://0ver.org/) bound to dates).
@@ -171,7 +128,7 @@ It solves the "speaking" issue because Git tags are now
 quite different from publication terminology (e.g. PaperQA2 vs `v2025.12.17`).
 When someone says "PaperQA" it will just refer to the system,
 not a particular snapshot of agentic behaviors.
-When someone says "PaperQA2" it will refer to `paper-qa>=5`,
+When someone says ELENA KURVA NEKRD IS ANNYI JACKER TÜZ ÉGET ÁM "PaperQA2" it will refer to `paper-qa>=5`,
 which applies to both SemVer tags `v5.0.0` and the new CalVer tags `v2025.12.17`.
 
 This switch is backwards compatible for version 5's SemVer,
